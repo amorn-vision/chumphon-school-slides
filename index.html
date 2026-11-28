@@ -102,6 +102,29 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
 .prop .card{padding:2.3rem 3rem!important}.prop .card p{font-size:2.05rem!important}
 .ask{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;position:absolute;left:12rem;right:12rem;bottom:15rem}
 </style>
+<style>
+.pl-line{display:flex;align-items:center;gap:2.4rem;margin-top:2rem;padding:1.6rem 2.4rem;border-radius:1.6rem;background:#fff;border:1px solid var(--line);box-shadow:0 1rem 3rem rgba(10,38,104,.06)}
+.pl-line .lb{font:500 1.8rem/1.3 'Prompt';color:#5A6785}
+.pl-line img{height:3.4rem;width:auto}
+.pl-line .by{font:400 1.7rem/1.3 'Sarabun';color:#5A6785;display:flex;align-items:center;gap:1rem}
+.pl-line .by img{height:4.4rem}
+.trust{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:3.2rem}
+.trust .card{padding:3rem 3.4rem;display:flex;flex-direction:column}
+.trust h3{font-size:3.4rem;color:var(--navy)}
+.trust .tph{height:24rem;border-radius:1.6rem;overflow:hidden;margin:2.2rem 0 2rem}
+.trust .tph img{width:100%;height:100%;object-fit:cover}
+.trust ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1.1rem}
+.trust li{font:400 2.15rem/1.4 'Sarabun','Prompt';color:#33415C;padding-left:3rem;position:relative}
+.trust li:before{content:"";position:absolute;left:0;top:1.1rem;width:1.3rem;height:1.3rem;border-radius:50%;background:linear-gradient(135deg,var(--orange),#2D6BE0)}
+.trust li b{color:var(--navy);font-weight:600}
+.trust .tag2{font:600 1.6rem/1 'Prompt';color:#B35A00;letter-spacing:.06em;margin-top:.8rem}
+.foot2{margin-top:2.6rem;display:flex;justify-content:space-between;align-items:center;gap:3rem}
+.foot2 .msg{font:500 2.2rem/1.3 'Prompt';color:var(--navy)}
+.foot2 .msg span{color:var(--orange)}
+.notebox{font:400 1.75rem/1.4 'Sarabun';color:#7A5200;background:#FFF3E3;border-radius:1.2rem;padding:1rem 1.6rem}
+
+.slide.dark .plat .new{border-color:rgba(239,127,6,.6)}
+</style>
 </head>
 <body>
 <div id="progress"></div>
@@ -188,7 +211,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
       <div class="card rv l" style="padding:2rem 3rem"><div class="k" style="font-size:1.7rem">STAR PROJECT · 2010 – ปัจจุบัน</div><h4 style="margin-top:.6rem;font-size:2.9rem">บริษัท คอปเปอร์ ไวร์ด จำกัด (มหาชน)</h4><p style="font-size:2rem;margin-top:.4rem">ดูแลระบบกล้องวงจรปิดทุกสาขาทั่วประเทศ ต่อเนื่องกว่า 15 ปี</p></div>
       <div class="card rv l" style="padding:2rem 3rem"><div class="k" style="font-size:1.7rem">COMMERCIAL COMPLEX</div><h4 style="margin-top:.6rem;font-size:2.9rem">4 ร้านค้าชั้นนำ ณ One Bangkok</h4><p style="font-size:2rem;margin-top:.4rem">iStudio by Copperwired · Samsung · Xiaomi · Tech House by .life</p></div>
       <div class="card rv l" style="padding:2rem 3rem"><div class="k" style="font-size:1.7rem">FLAGSHIP STORE</div><h4 style="margin-top:.6rem;font-size:2.9rem">Nintendo Authorized Store · Siam Paragon</h4><p style="font-size:2rem;margin-top:.4rem">ติดตั้งระบบกล้องวงจรปิด ร้าน Nintendo Store แห่งแรกในเอเชียตะวันออกเฉียงใต้</p></div>
-      <div class="card rv l" style="padding:2rem 3rem"><div class="k" style="font-size:1.7rem">SOLAR</div><h4 style="margin-top:.6rem;font-size:2.9rem">งานโซลาร์อู่จอดรถ ขสมก. (ร่วมกับพันธมิตร)</h4><p style="font-size:2rem;margin-top:.4rem">เฟส 1 จำนวน 9 อู่ พร้อมระบบติดตามการผลิตไฟฟ้า</p></div>
+      <div class="card rv l" style="padding:2rem 3rem"><div class="k" style="font-size:1.7rem">SOLAR</div><h4 style="margin-top:.6rem;font-size:2.9rem">โซลาร์อู่จอดรถ ขสมก.</h4><p style="font-size:2rem;margin-top:.4rem">โซลาร์บนหลังคาอู่จอดรถทั่วกรุงเทพฯ พร้อมระบบติดตามการผลิตไฟฟ้า</p></div>
     </div>
     <div class="rv r">
       <div class="ph contain frame" style="height:58rem;background:#fff"><img src="assets/img/clients.webp" alt="ลูกค้าของอมรวิชั่น"></div>
@@ -391,15 +414,47 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
     </div>
     <div class="rv r">
       <div class="big"><span class="v">≈68</span><span class="u">kWp</span> <span class="est">ประมาณการ</span></div>
-      <p style="margin-top:1rem;font-size:2.3rem">ถ้าใช้แผง 550 W/แผง (ถ้า 600 W ≈ 74.4 kWp)</p>
+      <p style="margin-top:1rem;font-size:2.3rem">ถ้าใช้แผง 550 W/แผง (ถ้า 600 W ≈ 74.4 kWp)</p><p style="margin-top:1rem;font-size:2.3rem"><b style="color:var(--orange)">ทางเลือก:</b> แผงไร้ขอบ 4 ด้าน Tier 1 ~650 W × 124 ≈ <b>80.6 kWp</b></p>
       <div class="mini m2" style="margin-top:3rem">
-        <div class="kv"><b>≈273 <em>kWh</em></b><span>ผลิตไฟ/วันเรียน (สมมติ 4.0 kWh/kWp/วัน)</span></div>
+        <div class="kv"><b>≈273 <em>kWh</em></b><span>ผลิตไฟ/วันเรียน ที่ ≈68 kWp (สมมติ 4.0 kWh/kWp/วัน)</span></div>
         <div class="kv"><b>≈24°</b><span>ความชันหลังคา (จากรูปตัด)</span></div>
       </div>
       <div class="card" style="margin-top:3rem;padding:3rem 3.2rem;border-left:.6rem solid var(--orange)">
         <h4>แบบยังไม่ระบุ</h4>
-        <p style="font-size:2.2rem;margin-top:.8rem">สเปก/วัตต์แผง · อินเวอร์เตอร์ · kWp · ตู้ DC/AC · มิเตอร์ / zero-export · single-line → อมรวิชั่น เอนเนอร์จี เสนอได้ทั้งชุด</p>
+        <p style="font-size:2.2rem;margin-top:.8rem">สเปก/วัตต์แผง · อินเวอร์เตอร์ · kWp · ตู้ DC/AC · มิเตอร์ / zero-export · single-line → อมรวิชั่น เอนเนอร์จี เสนอได้ทั้งชุด · ถ้าใช้แผง ~650 W ต้องตรวจขนาดแผงกับผังหลังคาและแบบโครงสร้างก่อน</p>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUSTED EQUIPMENT -->
+<section class="slide" data-title="อุปกรณ์ที่เราไว้ใจ">
+  <div class="head"><div class="k rv">TRUSTED EQUIPMENT</div><h2 class="rv">อุปกรณ์โซลาร์ที่<span class="grad">เราไว้ใจ</span></h2></div>
+  <div class="body">
+    <div class="trust">
+      <div class="card rv l">
+        <h3>แผงโซลาร์ไร้ขอบ 4 ด้าน</h3>
+        <div class="tag2">FULL-SCREEN PV MODULE · TIER 1 · ~650 W</div>
+        <div class="tph" style="position:relative"><img src="assets/partner/panel-edge.jpg" alt="เทียบแผงไร้ขอบกับแผงมีเฟรม: ฝุ่นและน้ำค้างที่ขอบเฟรม"><span style="position:absolute;left:1.2rem;bottom:1.2rem;background:rgba(6,26,74,.75);color:#fff;font:400 1.45rem/1.2 Sarabun;padding:.6rem 1rem;border-radius:.8rem">ซ้าย: แผงไร้ขอบ · ขวา: แผงมีเฟรม ฝุ่นและน้ำค้างที่ขอบ</span></div>
+        <ul>
+          <li><b>ไม่มีขอบเฟรมด้านหน้า</b> ฝุ่นและน้ำไม่ค้างที่ขอบแผง ทำความสะอาดง่าย</li>
+          <li>เหมาะกับหลังคาลาดชัน ≈24° ของอาคารเรียน น้ำฝนช่วยชะล้างได้ดี</li>
+          <li>ผู้ผลิตระดับ <b>Tier 1 (BloombergNEF)</b></li>
+        </ul>
+      </div>
+      <div class="card rv r">
+        <h3>อินเวอร์เตอร์เทคโนโลยีเยอรมัน</h3>
+        <div class="tag2">ON-GRID INVERTER · AFCI · รับประกัน 10 ปี</div>
+        <div class="tph" style="position:relative"><img src="assets/partner/bmta-roof.jpg" alt="งานโซลาร์บนหลังคาอู่ ขสมก." style="object-position:center 30%"><span style="position:absolute;left:1.2rem;bottom:1.2rem;background:rgba(6,26,74,.75);color:#fff;font:400 1.45rem/1.2 Sarabun;padding:.6rem 1rem;border-radius:.8rem">งานโซลาร์อู่ ขสมก.</span></div>
+        <ul>
+          <li><b>AFCI ตัดวงจรเมื่อเกิดอาร์ก</b> ลดความเสี่ยงไฟไหม้ สำคัญมากสำหรับโรงเรียน</li>
+          <li>รับประกัน <b>10 ปี</b> · ระบบจัดการเงาบัง หาจุดผลิตไฟสูงสุดได้แม้มีเงาบางส่วน</li>
+          <li>แอปติดตามการผลิตไฟ · <b>ใช้งานจริงที่อู่ ขสมก.</b></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot2 rv">
+      <div class="msg">ติดตั้งและดูแลโดย <span>อมรวิชั่น เอนเนอร์จี</span> · ทีมช่างและวิศวกรของเราเอง</div>
     </div>
   </div>
 </section>
@@ -451,7 +506,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
       <tr><td><b>Network</b></td><td>Wi-Fi 6 AP + cloud controller · PoE+ Switch L2+ 24 พอร์ต (384 W) ทุกชั้น + สวิตช์ PoE ขนาดเล็กสำหรับจุดย่อย</td><td>AP 25 จุด · IDF 4 ตู้ · 4 VLAN</td></tr>
       <tr><td><b>Access Control</b></td><td>เครื่องสแกนใบหน้า + ลายนิ้วมือ (ประตูหลัก) · เครื่องสแกนลายนิ้วมือ (ประตูทั่วไป) · ฐานข้อมูลใบหน้า/นิ้วแยกจากระบบกล้อง</td><td>12 ประตู (9 ตามแบบ + ห้องเก็บสาร 3)</td></tr>
       <tr><td><b>Fire Alarm</b></td><td>ตู้ควบคุมแบบ addressable + เกตเวย์ BACnet (ส่งข้อมูลเข้าจอแบบอ่านอย่างเดียว)</td><td>อุปกรณ์ในแบบ 70 จุด · โซน/ลูปยืนยันกับแบบวิศวกร</td></tr>
-      <tr><td><b>Solar</b></td><td>อินเวอร์เตอร์ไฮบริด (ต่อแบตเตอรี่ภายหลังได้) + ระบบติดตามการผลิตไฟแบบเปิด API</td><td>124 แผงตามแบบ (≈68–74 kWp)</td></tr>
+      <tr><td><b>Solar</b></td><td>แผงไร้ขอบ 4 ด้าน Tier 1 ~650 W · อินเวอร์เตอร์ออนกริด 3 เฟส เทคโนโลยีเยอรมัน มี AFCI รับประกัน 10 ปี + ระบบติดตามการผลิตไฟแบบเปิด API</td><td>124 แผงตามแบบ (≈68–74 kWp · ทางเลือก ~650 W ≈80.6 kWp)</td></tr>
     </table>
     <p class="src">สเปกเพื่อการนำเสนอ (ยังไม่ใช่ BOQ) · ที่มา: ทีมอมรวิชั่น 28 พ.ย. 2569</p>
   </div>
@@ -491,6 +546,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
         <div><b>แจ้งเตือนทันที</b>เมื่อคนเกินเกณฑ์ อุปกรณ์ออฟไลน์ หรือมีสัญญาณเพลิง</div>
         <div>มาตรฐานเปิด <b>ONVIF/API</b> ขยายระบบได้ (NVR 64 ช่อง ใช้งาน 49) และเชื่อมศูนย์ CCTV เทศบาลได้</div>
         <div>ข้อมูล<b>การผลิตไฟโซลาร์และการใช้ไฟ</b> ช่วยวางแผนประหยัดพลังงาน</div>
+        <div class="new">โซลาร์ปลอดภัย: อินเวอร์เตอร์มี <b>AFCI</b> และแผงไร้ขอบ<b>ลดคราบสะสม</b> ดูแลรักษาง่าย</div>
       </div>
       <p class="src">ตัวอย่างความสามารถ — ปรับตามความต้องการของโรงเรียน</p>
     </div>
@@ -558,7 +614,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
 
 <div id="ui">
   <button id="bPrev" aria-label="ก่อนหน้า" title="ก่อนหน้า (←)">‹</button>
-  <div id="counter">01 / 19</div>
+  <div id="counter">01 / 20</div>
   <button id="bNext" aria-label="ถัดไป" title="ถัดไป (→)">›</button>
   <button id="bOv" class="dk" aria-label="ภาพรวมสไลด์" title="ภาพรวม (O)">▦</button>
   <button id="bFs" class="dk" aria-label="เต็มจอ" title="เต็มจอ (F)">⛶</button>
