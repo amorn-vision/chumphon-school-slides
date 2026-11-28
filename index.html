@@ -77,10 +77,10 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
 .hub .node span{display:block;font:400 1.85rem/1.3 'Sarabun';color:rgba(225,233,250,.75);margin-top:.4rem}
 .hub svg.lk{position:absolute;inset:0;width:100%;height:100%}
 .hub svg.lk line{stroke:rgba(90,169,255,.35);stroke-width:2;stroke-dasharray:6 8}
-.tor{counter-reset:t;display:flex;flex-direction:column;gap:1.8rem}
-.tor div{counter-increment:t;position:relative;padding:2rem 2.4rem 2rem 7.4rem;border-radius:1.8rem;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.14);font:400 2.3rem/1.45 'Sarabun';color:rgba(235,241,255,.92)}
-.tor div::before{content:counter(t,decimal-leading-zero);position:absolute;left:2.4rem;top:2.1rem;font:600 2.4rem/1 'Prompt';color:var(--orange2)}
-.tor b{color:#fff;font-weight:600}
+.plat{counter-reset:t;display:flex;flex-direction:column;gap:1.8rem}
+.plat div{counter-increment:t;position:relative;padding:2rem 2.4rem 2rem 7.4rem;border-radius:1.8rem;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.14);font:400 2.3rem/1.45 'Sarabun';color:rgba(235,241,255,.92)}
+.plat div::before{content:counter(t,decimal-leading-zero);position:absolute;left:2.4rem;top:2.1rem;font:600 2.4rem/1 'Prompt';color:var(--orange2)}
+.plat b{color:#fff;font-weight:600}
 .tl.t6 .tl-item h4{font-size:2.8rem}.tl.t6 .tl-item p{font-size:2.15rem}
 .cv3 .cv-photo{object-position:center}
 .divider .dv-photo{position:absolute;right:0;top:0;width:58%;height:100%;object-fit:cover;opacity:.28;mask-image:linear-gradient(90deg,transparent,#000 45%);-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%)}
@@ -204,7 +204,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
   <div class="body g2" style="gap:3.6rem;margin-top:6rem">
     <div class="card feat rv" style="padding:4.4rem"><div class="icb"><i data-i="users"></i></div><div><h3>ทีมเดียว จบครบทุกระบบ</h3><p style="margin-top:1.2rem">CCTV · เครือข่าย · Access Control · โซลาร์ ออกแบบร่วมกันบนโครงข่ายเดียว ไม่ต้องประสานหลายผู้รับเหมา</p></div></div>
     <div class="card feat rv" style="padding:4.4rem"><div class="icb blue"><i data-i="map"></i></div><div><h3>ออกแบบจากแบบจริงของอาคาร</h3><p style="margin-top:1.2rem">นับอุปกรณ์จากแบบ DWG ทุกแผ่น พร้อมโมเดล 3D ให้ดูตำแหน่งทุกจุดก่อนติดตั้ง</p></div></div>
-    <div class="card feat rv" style="padding:4.4rem"><div class="icb blue"><i data-i="shield"></i></div><div><h3>เปิดกว้าง ไม่ผูกยี่ห้อ</h3><p style="margin-top:1.2rem">ยึดมาตรฐาน ONVIF และ API แบบเปิด ช่วยร่าง TOR ที่แข่งขันได้ตามระเบียบจัดซื้อ</p></div></div>
+    <div class="card feat rv" style="padding:4.4rem"><div class="icb blue"><i data-i="shield"></i></div><div><h3>มาตรฐานเปิด ขยายได้</h3><p style="margin-top:1.2rem">ยึดมาตรฐาน ONVIF และ API แบบเปิด เพิ่มอุปกรณ์หรือเชื่อมระบบอื่นได้ในอนาคต</p></div></div>
     <div class="card feat rv" style="padding:4.4rem"><div class="icb"><i data-i="headset"></i></div><div><h3>ดูแลหลังการขายต่อเนื่อง</h3><p style="margin-top:1.2rem">ทีมซัพพอร์ตพร้อมดูแลระบบ ประสบการณ์กว่า <span class="grad" data-count="15">15</span> ปี ลูกค้ากว่า <b style="color:#fff;font-weight:600"><span data-count="1000">1,000</span> ราย</b></p></div></div>
   </div>
 </section>
@@ -334,7 +334,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
     </div>
     <div class="rv r">
       <div class="ph frame" style="height:50rem"><img src="assets/shots3d/3d-pcount-f1.jpg" alt="โมเดล 3D ชั้น 1 จุดนับคนที่เสนอ"></div>
-      <p class="src">โมเดล 3D ชั้น 1 — สีส้ม "นับคน (ข้อเสนอ)" · รุ่นที่ทีมเสนอ: Dahua Fisheye 360° DH-IPC-EW5541P-AS (People Counting in Area + Heat Map)</p>
+      <p class="src">โมเดล 3D ชั้น 1 — สีส้ม "นับคน (ข้อเสนอ)" · สเปกที่เสนอ: กล้อง Fisheye 360° 5MP พร้อม AI นับคนในพื้นที่ + Heat Map</p>
     </div>
   </div>
 </section>
@@ -376,7 +376,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
     </div>
     <div class="rv r">
       <div class="ph frame" style="height:48rem"><img src="assets/shots3d/3d-floor2-net.jpg" alt="โมเดล 3D ชั้น 2 Wi-Fi และ Access Control"></div>
-      <p class="src">ภาพจากโมเดล 3D ชั้น 2 (เปิดเฉพาะ Wi-Fi + Access Control) · สเปก AP / มาตรฐาน Wi-Fi ไม่ระบุในแบบ — กำหนดใน TOR</p>
+      <p class="src">ภาพจากโมเดล 3D ชั้น 2 (เปิดเฉพาะ Wi-Fi + Access Control) · สเปก AP / มาตรฐาน Wi-Fi ไม่ระบุในแบบ — อมรวิชั่นเสนอ Wi-Fi 6</p>
     </div>
   </div>
 </section>
@@ -443,17 +443,17 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
 
 <!-- EQUIPMENT LINEUP -->
 <section class="slide" data-title="อุปกรณ์ที่เสนอ 5 ระบบ">
-  <div class="head"><div class="k rv">PROPOSED EQUIPMENT</div><h2 class="rv">รุ่นอุปกรณ์ที่เสนอ <span class="grad">5 ระบบ</span></h2></div>
+  <div class="head"><div class="k rv">PROPOSED EQUIPMENT</div><h2 class="rv">สเปกอุปกรณ์ที่เสนอ <span class="grad">5 ระบบ</span></h2></div>
   <div class="body rv" style="margin-top:4rem">
     <table class="tbl lu">
-      <tr><th>ระบบ</th><th>รุ่นหลักที่เสนอ</th><th>ปริมาณ / ขอบเขต</th></tr>
-      <tr><td><b>CCTV · Dahua</b></td><td>Fisheye 360° DH-IPC-EW5541P-AS (ในอาคาร) / IPC-EBW5641-AS (นอกอาคาร IP67/IK10) · Panoramic 180° IPC-PFW5849-A180-E2-ASTE · NVR DHI-NVR5864-EI · HDD 10 TB ×8</td><td>49 ตัวตามแบบ + 3 ห้องเก็บสาร (+ ชุดนับคน 45 ตัวเป็นทางเลือก)</td></tr>
-      <tr><td><b>Network · TP-Link Omada</b></td><td>Wi-Fi 6 AP EAP670 (ทางเลือก EAP650) · Controller OC300 · PoE+ Switch TL-SG3428MP (24 พอร์ต 384 W) + TL-SG2210MP</td><td>AP 25 จุด · IDF 4 ตู้ · 4 VLAN</td></tr>
-      <tr><td><b>Access Control · Dahua</b></td><td>สแกนหน้า+นิ้ว DHI-ASI6214D-W (หลัก) · สแกนนิ้ว ASI1212D-D (ประตูทั่วไป) · ฐานข้อมูลใบหน้า/นิ้วแยกจากระบบกล้อง</td><td>12 ประตู (9 ตามแบบ + ห้องเก็บสาร 3)</td></tr>
-      <tr><td><b>Fire Alarm</b></td><td>ตู้ addressable NOTIFIER NFS-320E + เกตเวย์ BACNET-GW-3 (ส่งข้อมูลเข้าจอแบบอ่านอย่างเดียว)</td><td>อุปกรณ์ในแบบ 70 จุด · โซน/ลูปยืนยันกับแบบวิศวกร</td></tr>
-      <tr><td><b>Solar</b></td><td>อินเวอร์เตอร์ Sigenergy PV 50M1-HYA (ไฮบริด ต่อแบตเตอรี่ภายหลังได้) หรือ Huawei FusionSolar + ตัวเก็บข้อมูล</td><td>124 แผงตามแบบ (≈68–74 kWp)</td></tr>
+      <tr><th>ระบบ</th><th>สเปกหลักที่เสนอ</th><th>ปริมาณ / ขอบเขต</th></tr>
+      <tr><td><b>CCTV</b></td><td>Fisheye 360° 5MP พร้อม AI นับคน/Heat Map (ในอาคาร) · Fisheye 360° กันน้ำกันกระแทก IP67/IK10 (นอกอาคาร) · Panoramic 180° · NVR 64 ช่อง · HDD 10 TB ×8 (RAID 5)</td><td>49 ตัวตามแบบ + 3 ห้องเก็บสาร (+ ชุดนับคน 45 ตัวเป็นทางเลือก)</td></tr>
+      <tr><td><b>Network</b></td><td>Wi-Fi 6 AP + cloud controller · PoE+ Switch L2+ 24 พอร์ต (384 W) ทุกชั้น + สวิตช์ PoE ขนาดเล็กสำหรับจุดย่อย</td><td>AP 25 จุด · IDF 4 ตู้ · 4 VLAN</td></tr>
+      <tr><td><b>Access Control</b></td><td>เครื่องสแกนใบหน้า + ลายนิ้วมือ (ประตูหลัก) · เครื่องสแกนลายนิ้วมือ (ประตูทั่วไป) · ฐานข้อมูลใบหน้า/นิ้วแยกจากระบบกล้อง</td><td>12 ประตู (9 ตามแบบ + ห้องเก็บสาร 3)</td></tr>
+      <tr><td><b>Fire Alarm</b></td><td>ตู้ควบคุมแบบ addressable + เกตเวย์ BACnet (ส่งข้อมูลเข้าจอแบบอ่านอย่างเดียว)</td><td>อุปกรณ์ในแบบ 70 จุด · โซน/ลูปยืนยันกับแบบวิศวกร</td></tr>
+      <tr><td><b>Solar</b></td><td>อินเวอร์เตอร์ไฮบริด (ต่อแบตเตอรี่ภายหลังได้) + ระบบติดตามการผลิตไฟแบบเปิด API</td><td>124 แผงตามแบบ (≈68–74 kWp)</td></tr>
     </table>
-    <p class="src">รุ่นเพื่อการนำเสนอ (ยังไม่ใช่ BOQ) — ใน TOR จะเขียนเป็นสเปกเชิงประสิทธิภาพ ไม่ระบุยี่ห้อ/รุ่น · ที่มา: รายงานชุดรุ่นอุปกรณ์ 5 ระบบ ทีมอมรวิชั่น 28 พ.ย. 2569</p>
+    <p class="src">สเปกเพื่อการนำเสนอ (ยังไม่ใช่ BOQ) · ที่มา: ทีมอมรวิชั่น 28 พ.ย. 2569</p>
   </div>
 </section>
 <!-- 10 PROPOSED ADDITIONS -->
@@ -478,21 +478,21 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
 <!-- 11 PLATFORM -->
 <section class="slide dark" data-title="แพลตฟอร์มรวมศูนย์">
   <div class="bg-anim"><span class="blob b2 px" style="--d:14;opacity:.25"></span><span class="blob b1 px" style="--d:-10;opacity:.3"></span><div class="gridlines" style="opacity:.45"></div></div>
-  <div class="head"><div class="k rv">INTEGRATED PLATFORM</div><h2 class="rv">ดูแลทุกระบบจาก<span class="grad">จุดเดียว</span> — เปิดกว้าง ไม่ผูกยี่ห้อ</h2></div>
+  <div class="head"><div class="k rv">INTEGRATED PLATFORM</div><h2 class="rv">ดูแลทุกระบบจาก<span class="grad">จุดเดียว</span> — มาตรฐานเปิด ขยายได้</h2></div>
   <div class="body" style="display:grid;grid-template-columns:1.1fr .9fr;gap:4.5rem;margin-top:3rem">
     <div class="rv z">
       <div class="dash"><img src="assets/img/dashboard-demo.jpg" alt="ตัวอย่างหน้าจอศูนย์ควบคุมห้อง ผอ."><span class="sd">ตัวอย่าง · SAMPLE DATA</span></div>
       <p class="src">หน้าจอตัวอย่างศูนย์ควบคุมห้อง ผอ.: โซลาร์ · CCTV + AI นับคน · เครือข่าย · แจ้งเหตุเพลิงไหม้ · Access Control — ข้อมูลจำลอง ดูได้ที่ amorn-vision.github.io/school-dashboard-demo · Fire Alarm แสดงผลแบบอ่านอย่างเดียว ไม่ส่งคำสั่งกลับตู้</p>
     </div>
     <div class="rv r">
-      <h4 style="font-size:2.8rem;margin-bottom:2.2rem">ตัวอย่างข้อความ TOR แบบเปิด (brand-neutral)</h4>
-      <div class="tor">
-        <div>กล้องและเครื่องบันทึกต้องรองรับมาตรฐาน <b>ONVIF</b> และเชื่อมต่อผ่าน <b>SDK/API แบบเปิด</b></div>
-        <div>ซอฟต์แวร์บริหารจัดการต้องรองรับอุปกรณ์ได้ <b>ไม่น้อยกว่า 3 ยี่ห้อ</b> ไม่ระบุยี่ห้อหรือรุ่น</div>
-        <div>กำหนดสเปกเชิงประสิทธิภาพ: ความละเอียด ≥ 4MP · H.265 · บันทึก ≥ 30 วัน · RAID 5</div>
-        <div>เผื่อขยายระบบ (NVR 64 ช่อง ใช้งาน 49) และเชื่อมต่อศูนย์ CCTV เทศบาลได้ (ONVIF/RTSP)</div>
+      <h4 style="font-size:2.8rem;margin-bottom:2.2rem">ประโยชน์ของศูนย์ควบคุมรวม</h4>
+      <div class="plat">
+        <div>เห็นทุกระบบใน<b>จอเดียวที่ห้อง ผอ.</b>: กล้อง + AI นับคน · เครือข่าย · แจ้งเหตุเพลิงไหม้ · Access Control · โซลาร์</div>
+        <div><b>แจ้งเตือนทันที</b>เมื่อคนเกินเกณฑ์ อุปกรณ์ออฟไลน์ หรือมีสัญญาณเพลิง</div>
+        <div>มาตรฐานเปิด <b>ONVIF/API</b> ขยายระบบได้ (NVR 64 ช่อง ใช้งาน 49) และเชื่อมศูนย์ CCTV เทศบาลได้</div>
+        <div>ข้อมูล<b>การผลิตไฟโซลาร์และการใช้ไฟ</b> ช่วยวางแผนประหยัดพลังงาน</div>
       </div>
-      <p class="src">ข้อความตัวอย่างเพื่อหารือ — ปรับตามระเบียบจัดซื้อจัดจ้างของเทศบาล</p>
+      <p class="src">ตัวอย่างความสามารถ — ปรับตามความต้องการของโรงเรียน</p>
     </div>
   </div>
 </section>
@@ -505,7 +505,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
     <div class="tl-line"><i></i></div>
     <div class="tl-item rv"><div class="year">29 พ.ย.</div><div class="dot"></div><h4>สำรวจหน้างาน</h4><p>ยืนยันทิศเหนือ หลังคา ห้อง MDF ตู้ MDB/มิเตอร์ ขอบิลค่าไฟ 12 เดือน</p></div>
     <div class="tl-item rv"><div class="year">STEP 2</div><div class="dot"></div><h4>ปรับแบบ + BOQ</h4><p>ปรับตำแหน่งอุปกรณ์ ปริมาณสาย และขนาดโซลาร์ตามข้อมูลจริง</p></div>
-    <div class="tl-item rv"><div class="year">STEP 3</div><div class="dot"></div><h4>ร่าง TOR แบบเปิด</h4><p>สเปกเชิงประสิทธิภาพ ONVIF + SDK/API รองรับ ≥ 3 ยี่ห้อ</p></div>
+    <div class="tl-item rv"><div class="year">STEP 3</div><div class="dot"></div><h4>สรุปสเปกระบบ</h4><p>เลือกสเปกให้เหมาะกับการใช้งานจริงและงบประมาณ</p></div>
     <div class="tl-item rv"><div class="year">STEP 4</div><div class="dot"></div><h4>งบประมาณ</h4><p>แยกหมวด CCTV/เครือข่าย/ความปลอดภัย และโซลาร์</p></div>
     <div class="tl-item rv"><div class="year">STEP 5</div><div class="dot"></div><h4>ติดตั้ง + ตรวจรับ</h4><p>ทดสอบทุกจุด ส่งแบบ As-built อบรมผู้ใช้งาน</p></div>
     <div class="tl-item rv"><div class="year">STEP 6</div><div class="dot"></div><h4>ดูแลหลังการขาย</h4><p>บำรุงรักษาและซัพพอร์ตต่อเนื่อง</p></div>
@@ -513,7 +513,7 @@ h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-fa
   <div class="ask">
     <div class="card feat rv"><div class="icb sm or"><i data-i="clipboard"></i></div><div><h4>ขอจากโรงเรียน/เทศบาล</h4><p style="font-size:2.2rem;margin-top:.6rem">บิลค่าไฟย้อนหลัง 12 เดือน · แบบไฟฟ้า/MDB · ขนาดหม้อแปลง</p></div></div>
     <div class="card feat rv"><div class="icb sm blue"><i data-i="pin"></i></div><div><h4>ยืนยันร่วมกันหน้างาน</h4><p style="font-size:2.2rem;margin-top:.6rem">ห้อง MDF/IDF · ทิศเหนือ/หลังคา · ขอบเขตกล้องรอบนอก</p></div></div>
-    <div class="card feat rv"><div class="icb sm"><i data-i="check"></i></div><div><h4>สิ่งที่อมรวิชั่นส่งมอบ</h4><p style="font-size:2.2rem;margin-top:.6rem">แบบ + BOQ ฉบับปรับปรุง · ร่าง TOR แบบเปิด · ข้อเสนอโซลาร์</p></div></div>
+    <div class="card feat rv"><div class="icb sm"><i data-i="check"></i></div><div><h4>สิ่งที่อมรวิชั่นส่งมอบ</h4><p style="font-size:2.2rem;margin-top:.6rem">แบบ + BOQ ฉบับปรับปรุง · สเปกระบบ · ข้อเสนอโซลาร์</p></div></div>
   </div>
   <p class="src rv" style="position:absolute;left:12rem;bottom:9.5rem;margin:0">กำหนดเวลาขั้นที่ 2–6 จะสรุปร่วมกับโรงเรียนและเทศบาลหลังการสำรวจหน้างาน</p>
 </section>
