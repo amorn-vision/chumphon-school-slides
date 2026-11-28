@@ -1,0 +1,488 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ข้อเสนอระบบอาคารอัจฉริยะ | โรงเรียนเทศบาล 1 บ้านท่าตะเภา ชุมพร | Amorn Vision</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#061A4A">
+<meta name="color-scheme" content="only light">
+<link rel="icon" href="assets/img/mark-color.webp">
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/deck.css">
+<style>
+/* ===== Chumphon deck additions (same look as amornvision.co.th/cctv-profile, Prompt/Sarabun) ===== */
+h1,h2,h3,h4,.k,.num,.year,.cover .co,.quote,.pill,.tag,.cap,.n,.pg,.foot{font-family:'Prompt','Kanit','Noto Sans Thai',system-ui,sans-serif}
+.sb{font-family:'Sarabun','Prompt',sans-serif}
+.tbl{width:100%;border-collapse:separate;border-spacing:0;font:400 2.3rem/1.35 'Sarabun','Prompt',sans-serif;color:#33415C;background:#fff;border-radius:2rem;overflow:hidden;box-shadow:0 1.6rem 4.6rem rgba(10,38,104,.08);border:1px solid rgba(10,38,104,.06)}
+.tbl th{background:var(--navy);color:#fff;font:500 2.1rem/1.2 'Prompt',sans-serif;padding:1.6rem 2rem;text-align:center}
+.tbl th:first-child,.tbl td:first-child{text-align:left}
+.tbl td{padding:1.35rem 2rem;border-top:1px solid var(--line);text-align:center}
+.tbl tr.tot td{background:linear-gradient(90deg,rgba(239,127,6,.10),rgba(0,44,153,.07));font-weight:600;color:var(--navy)}
+.tbl b{color:var(--orange);font-weight:600}
+.dark .tbl{background:rgba(255,255,255,.06);color:rgba(235,241,255,.9);border-color:rgba(255,255,255,.14)}
+.dark .tbl th{background:rgba(255,255,255,.12)}
+.dark .tbl td{border-color:rgba(255,255,255,.1)}
+.est{display:inline-flex;align-items:center;gap:.8rem;padding:.5rem 1.4rem;border-radius:10rem;background:#FFF3E3;color:#B35A00;font:500 1.75rem/1.2 'Prompt',sans-serif;border:1px solid rgba(239,127,6,.35);white-space:nowrap;vertical-align:middle}
+.dark .est{background:rgba(255,165,48,.14);color:#FFC37A;border-color:rgba(255,165,48,.4)}
+.src{font:400 1.75rem/1.45 'Sarabun',sans-serif;color:#7A879E;margin-top:2rem}
+.dark .src{color:rgba(255,255,255,.5)}
+.big{display:flex;align-items:baseline;gap:1.4rem}
+.big .v{font:600 9rem/1 'Prompt';background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big .u{font:500 3rem/1 'Prompt';color:var(--navy)}
+.mini{display:grid;gap:2.2rem}
+.mini.m2{grid-template-columns:1fr 1fr}.mini.m3{grid-template-columns:repeat(3,1fr)}.mini.m4{grid-template-columns:repeat(4,1fr)}
+.kv{background:#fff;border-radius:2.2rem;padding:2.6rem 2.8rem;border:1px solid rgba(10,38,104,.06);box-shadow:0 1.2rem 3.6rem rgba(10,38,104,.07)}
+.kv b{display:block;font:600 4.6rem/1.05 'Prompt';color:var(--navy)}
+.kv b em{font-style:normal;font-size:2.4rem;font-weight:500;color:var(--orange);margin-left:.6rem}
+.kv>span{display:block;font:400 2.1rem/1.35 'Sarabun','Prompt';color:var(--muted);margin-top:.8rem}
+.dark .kv{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border-color:rgba(255,255,255,.14);box-shadow:none}
+.dark .kv b{color:#fff}.dark .kv>span{color:rgba(225,233,250,.75)}
+.ul{list-style:none;display:flex;flex-direction:column;gap:1.5rem}
+.ul li{position:relative;padding-left:3.4rem;font:400 2.45rem/1.45 'Sarabun','Prompt';color:#33415C}
+.ul li::before{content:"";position:absolute;left:0;top:1.25rem;width:1.4rem;height:1.4rem;border-radius:.4rem;background:var(--grad)}
+.dark .ul li{color:rgba(235,241,255,.9)}
+.ul li b{color:var(--navy);font-weight:600}.dark .ul li b{color:#fff}
+.ph.contain{background:#fff}.ph.contain img{object-fit:contain}
+.chip{display:inline-flex;align-items:center;gap:.9rem;padding:.8rem 1.6rem;border-radius:10rem;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;font:500 1.9rem/1 'Prompt'}
+.chip i{width:1.4rem;height:1.4rem;border-radius:50%;display:inline-block}
+.chip b{color:var(--orange2);font-weight:600}
+/* live 3D */
+.v3d{position:absolute;left:12rem;right:12rem;top:23rem;bottom:15rem;border-radius:2.6rem;overflow:hidden;background:#0b1a3d;box-shadow:0 3rem 8rem rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.16)}
+.v3d img,.v3d iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.v3d iframe{background:transparent}
+.v3d.off iframe{display:none}
+.v3d .badge{position:absolute;right:2rem;bottom:8rem;z-index:3;display:flex;gap:1rem}
+.v3d .badge span{padding:.8rem 1.6rem;border-radius:1rem;background:rgba(6,26,74,.85);color:#fff;font:500 1.7rem/1 'Prompt'}
+.v3d .badge .live{background:#C62828}
+.v3d.off .badge .live{background:#55637D}
+.v3d .sw{all:unset;cursor:pointer;position:absolute;right:2rem;bottom:2.4rem;z-index:3;padding:.9rem 1.8rem;border-radius:1rem;background:rgba(6,26,74,.85);color:#fff;font:500 1.7rem/1 'Prompt';border:1px solid rgba(255,255,255,.2)}
+.v3d .sw:hover{background:var(--orange)}
+.v3d-chips{position:absolute;left:12rem;right:12rem;bottom:8.2rem;display:flex;flex-wrap:wrap;gap:1.2rem}
+/* bars */
+.bars{display:flex;flex-direction:column;gap:1.9rem}
+.bar{display:grid;grid-template-columns:33rem 1fr 15rem;align-items:center;gap:2rem;font:400 2.2rem/1.3 'Sarabun','Prompt';color:#33415C}
+.bar .t{height:3.4rem;border-radius:1rem;background:#EDF1F8;overflow:hidden}
+.bar .t i{display:block;height:100%;border-radius:1rem;background:var(--grad);transform-origin:left;transform:scaleX(0);transition:transform 1.6s var(--ease) .5s}
+.active .bar .t i,.static .bar .t i{transform:scaleX(1)}
+.bar .t i.b{background:linear-gradient(90deg,#5AA9FF,#002C99)}
+.bar b{font:600 2.4rem/1 'Prompt';color:var(--navy);text-align:right}
+/* platform hub */
+.hub{position:relative;height:66rem}
+.hub .core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:30rem;height:30rem;border-radius:50%;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 35% 30%,#3B7BEA,#0A2668 70%);box-shadow:0 0 0 1.4rem rgba(90,169,255,.12),0 0 8rem rgba(90,169,255,.35);color:#fff}
+.hub .core b{font:600 3.6rem/1.15 'Prompt'}.hub .core span{font:400 2rem/1.3 'Sarabun';opacity:.8;margin-top:.8rem}
+.hub .node{position:absolute;width:27rem;padding:2rem 2.2rem;border-radius:2rem;background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.18);color:#fff;text-align:center}
+.hub .node .ic{font-size:3.6rem;color:var(--orange2)}
+.hub .node b{display:block;font:600 2.5rem/1.2 'Prompt';margin-top:.8rem}
+.hub .node span{display:block;font:400 1.85rem/1.3 'Sarabun';color:rgba(225,233,250,.75);margin-top:.4rem}
+.hub svg.lk{position:absolute;inset:0;width:100%;height:100%}
+.hub svg.lk line{stroke:rgba(90,169,255,.35);stroke-width:2;stroke-dasharray:6 8}
+.tor{counter-reset:t;display:flex;flex-direction:column;gap:1.8rem}
+.tor div{counter-increment:t;position:relative;padding:2rem 2.4rem 2rem 7.4rem;border-radius:1.8rem;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.14);font:400 2.3rem/1.45 'Sarabun';color:rgba(235,241,255,.92)}
+.tor div::before{content:counter(t,decimal-leading-zero);position:absolute;left:2.4rem;top:2.1rem;font:600 2.4rem/1 'Prompt';color:var(--orange2)}
+.tor b{color:#fff;font-weight:600}
+.tl.t6 .tl-item h4{font-size:2.8rem}.tl.t6 .tl-item p{font-size:2.15rem}
+.cv3 .cv-photo{object-position:center}
+.mini.m3 .kv b{font-size:4rem;white-space:nowrap}.mini.m3 .kv b em{font-size:2rem;margin-left:.4rem}
+.tbl tr.tot td{background:#FFF3E3}
+.v3d{left:12rem;right:auto;top:22rem;bottom:auto;width:124rem;height:69.75rem}
+.v3d-side{position:absolute;left:140rem;right:12rem;top:22rem;display:flex;flex-direction:column;gap:1.3rem}
+.v3d-side .chip{justify-content:flex-start;font-size:2rem;padding:1.1rem 1.8rem}
+.v3d-side .src{margin-top:1.4rem;font-size:1.65rem}
+.prop .card{padding:2.3rem 3rem!important}.prop .card p{font-size:2.05rem!important}
+.ask{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem;position:absolute;left:12rem;right:12rem;bottom:15rem}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<main id="stage" aria-live="polite">
+
+<!-- 1 COVER -->
+<section class="slide dark cover cv3" data-title="หน้าปก">
+  <div class="cv-bg" aria-hidden="true">
+    <img class="cv-photo" src="assets/img/render-ext-pv.jpg" width="2000" height="1250" alt="">
+    <span class="cv-shade"></span>
+    <span class="blob b2 px" style="--d:22;opacity:.3"></span>
+    <div class="gridlines" style="opacity:.55"></div>
+    <span class="cv-scan"></span>
+  </div>
+  <div class="cv-hud" aria-hidden="true"><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i><span class="cv-rec"><b></b>REC</span><span class="cv-cam">CAM 01 · TTP SCHOOL · CHUMPHON</span></div>
+  <div class="cover-in cv-in">
+    <div class="cv-copy">
+      <img class="logo av-logo rv" src="assets/img/logo-white.webp" width="900" height="382" alt="Amorn Vision">
+      <div class="k rv">SMART &amp; SAFE SCHOOL PROPOSAL</div>
+      <h1 class="rv"><span class="nw">ข้อเสนอระบบความปลอดภัย เครือข่าย</span><br><span class="grad nw">และพลังงานแสงอาทิตย์</span></h1>
+      <div class="cv-meta rv">
+        <div class="co">อาคารเรียน ค.ส.ล. 4 ชั้น โรงเรียนเทศบาล 1 บ้านท่าตะเภา<small>เทศบาลเมืองชุมพร · จ.ชุมพร</small></div>
+        <div class="quote">นำเสนอโดย บริษัท อมรวิชั่น จำกัด · พฤศจิกายน 2569</div>
+      </div>
+      <div class="stats cv-stats">
+        <div class="stat rv"><div class="num"><span data-count="49">49</span></div><div class="lbl">จุดกล้อง CCTV ตามแบบ</div></div>
+        <div class="stat rv"><div class="num"><span data-count="124">124</span></div><div class="lbl">แผงโซลาร์ตามแบบ E-26</div></div>
+      </div>
+    </div>
+    <div class="cv-lens rv z" aria-hidden="true">
+      <span class="cv-ring o"></span><span class="cv-ring m"><i class="dot"></i></span><span class="cv-ring i"></span>
+      <span class="cv-sweep"></span><span class="cv-core"></span>
+      <img class="mk av-mark px" style="--d:-20" src="assets/img/mark-white.webp" width="397" height="382" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- 2 ABOUT -->
+<section class="slide" data-title="รู้จักอมรวิชั่น">
+  <div class="fill split">
+    <div>
+      <div class="k rv">ABOUT AMORN VISION</div>
+      <h2 class="rv">ผู้เชี่ยวชาญระบบอาคาร<span class="grad">ครบวงจร</span></h2>
+      <p class="lead rv" style="margin-top:3rem">ออกแบบ ติดตั้ง และดูแลระบบ ตั้งแต่กล้องวงจรปิด เครือข่าย ไปจนถึงพลังงานแสงอาทิตย์ — ทีมเดียวรับผิดชอบทั้งอาคาร</p>
+      <div class="mini m2 rv" style="margin-top:4rem">
+        <div class="kv"><b><span data-count="15">15</span><em>ปี+</em></b><span>ประสบการณ์ด้านระบบความปลอดภัย</span></div>
+        <div class="kv"><b><span data-count="1000">1,000</span><em>ราย+</em></b><span>ลูกค้าที่ไว้วางใจทั่วประเทศ</span></div>
+      </div>
+      <div class="mini m4 rv" style="margin-top:2.4rem">
+        <div class="card" style="padding:2.6rem 2rem;text-align:center"><div class="icb sm or" style="margin:0 auto"><i data-i="sun"></i></div><h4 style="margin-top:1.4rem">Solar</h4></div>
+        <div class="card" style="padding:2.6rem 2rem;text-align:center"><div class="icb sm blue" style="margin:0 auto"><i data-i="cctv"></i></div><h4 style="margin-top:1.4rem">CCTV</h4></div>
+        <div class="card" style="padding:2.6rem 2rem;text-align:center"><div class="icb sm" style="margin:0 auto"><i data-i="building"></i></div><h4 style="margin-top:1.4rem">Smart Home</h4></div>
+        <div class="card" style="padding:2.6rem 2rem;text-align:center"><div class="icb sm blue" style="margin:0 auto"><i data-i="globe"></i></div><h4 style="margin-top:1.4rem">Network</h4></div>
+      </div>
+      <p class="src rv">บริษัท อมรวิชั่น จำกัด (CCTV · ความปลอดภัย · เครือข่าย) &nbsp;|&nbsp; บริษัท อมรวิชั่น เอนเนอร์จี จำกัด (โซลาร์เซลล์)</p>
+    </div>
+    <div class="rv r" style="position:relative">
+      <div class="deco" style="inset:-3rem 4rem 6rem -3rem"></div>
+      <div class="ph frame" style="height:62rem"><img src="assets/img/install-1.webp" alt="ทีมติดตั้งอมรวิชั่น"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 PROJECT OVERVIEW -->
+<section class="slide" data-title="ภาพรวมโครงการ">
+  <div class="head"><div class="k rv">PROJECT OVERVIEW</div><h2 class="rv">อาคารเรียน ค.ส.ล. <span class="grad">4 ชั้น + หลังคา</span></h2></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;margin-top:4rem">
+    <div>
+      <div class="mini m3 rv">
+        <div class="kv"><b>90 <em>ม.</em></b><span>ความยาวอาคาร (กริด 1–20)</span></div>
+        <div class="kv"><b>18.5 <em>ม.</em></b><span>ความลึกอาคาร (กริด A–F)</span></div>
+        <div class="kv"><b>≈4,600 <em>ตร.ม.</em></b><span>พื้นที่ใช้สอยรวม (ประมาณจากโมเดล)</span></div>
+      </div>
+      <ul class="ul rv" style="margin-top:3.4rem">
+        <li><b>ชั้น 1</b> โรงอาหาร 960 ที่นั่ง · ห้องครัว · ห้องล้าง/เก็บภาชนะ · LIFT</li>
+        <li><b>ชั้น 2</b> ห้อง ผอ. + ธุรการ · ห้องกลุ่มบริหาร 4 ห้อง · ห้องเรียน ป.4–ม.1</li>
+        <li><b>ชั้น 3</b> ห้องเรียน ม.2–ม.6 · ห้องสมุดดิจิทัล · ห้องพักครู</li>
+        <li><b>ชั้น 4</b> แล็บเคมี/ฟิสิกส์/ชีวะ · ห้องเก็บสาร 3 ห้อง · ห้องประชุม</li>
+        <li><b>หลังคา</b> ทรงปั้นหยา ชัน ≈24° · วางแผงโซลาร์ตามแบบ 124 แผง</li>
+      </ul>
+      <p class="src rv">ที่มา: ชุดแบบก่อสร้าง (DWG) ระดับชั้น +0.25 / +3.75 / +7.25 / +10.75 ม. · สูงชั้นละ 3.50 ม.</p>
+    </div>
+    <div class="rv r">
+      <table class="tbl">
+        <tr><th>ระบบในแบบ (นับจากสัญลักษณ์)</th><th>จำนวน</th></tr>
+        <tr><td>กล้องวงจรปิด CCTV</td><td><b>49</b> ตัว</td></tr>
+        <tr><td>Wi-Fi Access Point</td><td><b>25</b> จุด</td></tr>
+        <tr><td>Access Control</td><td><b>9</b> จุด</td></tr>
+        <tr><td>เสียงตามสาย PA (ลำโพง/ฮอร์น/V.C.)</td><td><b>36</b> จุด</td></tr>
+        <tr><td>แจ้งเหตุเพลิงไหม้</td><td><b>70</b> จุด</td></tr>
+        <tr><td>เครื่องปรับอากาศ (FCU ในโมเดล)</td><td><b>71</b> จุด</td></tr>
+        <tr><td>แผงโซลาร์ (แบบ E-26)</td><td><b>124</b> แผง</td></tr>
+        <tr class="tot"><td>จุดที่อมรวิชั่นเสนอเพิ่ม</td><td>12 จุด</td></tr>
+      </table>
+      <p class="src">* แอร์ในโมเดล 71 จุด (ตำแหน่งที่วางได้) — ตารางแอร์ในแบบ E-21 ระบุ FCU 86 เครื่อง</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 LIVE 3D -->
+<section class="slide dark" data-title="โมเดล 3D (LIVE)">
+  <div class="bg-anim"><span class="blob b1 px" style="--d:-10;opacity:.25"></span><div class="gridlines" style="opacity:.5"></div></div>
+  <div class="head"><div class="k rv">INTERACTIVE 3D MODEL</div><h2 class="rv">ดูทุกระบบในอาคาร <span class="grad">แบบ 3 มิติ</span></h2></div>
+  <div class="v3d rv z" id="v3d">
+    <img src="assets/shots3d/3d-overall.jpg" alt="โมเดล 3D อาคารเรียน (ภาพนิ่ง)">
+    <iframe data-src="https://amorn-vision.github.io/chumphon-school-3d/" title="โมเดล 3D โรงเรียนเทศบาล 1 บ้านท่าตะเภา" loading="lazy" allow="fullscreen" allowfullscreen></iframe>
+    <div class="badge"><span class="live" id="v3dState">● LIVE</span><span>เลือกชั้น 1–4 / หลังคา / ผัง 2D · เปิด-ปิดระบบได้</span></div>
+    <button class="sw" id="v3dSw" type="button">สลับเป็นภาพนิ่ง</button>
+  </div>
+  <div class="v3d-side rv r">
+    <span class="chip"><i style="background:#e53935"></i>CCTV <b>49</b></span>
+    <span class="chip"><i style="background:#1e88e5"></i>Wi-Fi <b>25</b></span>
+    <span class="chip"><i style="background:#2e9d4a"></i>Access Control <b>9</b></span>
+    <span class="chip"><i style="background:#8e24aa"></i>เสียงตามสาย PA <b>36</b></span>
+    <span class="chip"><i style="background:#c62828"></i>แจ้งเหตุเพลิงไหม้ <b>70</b></span>
+    <span class="chip"><i style="background:#00acc1"></i>แอร์ <b>71</b></span>
+    <span class="chip"><i style="background:#5AA9FF"></i>โซลาร์ <b>124</b> แผง</span>
+    <span class="chip"><i style="background:#00bfa5"></i>จุดเสนอเพิ่ม <b>12</b></span>
+    <p class="src">amorn-vision.github.io/chumphon-school-3d<br>โมเดลสร้างจากแปลนในแบบเพื่อวางแผนระบบ (ไม่ใช่แบบก่อสร้าง) · ทิศเหนือในโมเดลเป็นค่าสมมติ ต้องยืนยันหน้างาน</p>
+  </div>
+</section>
+
+<!-- 5 CCTV -->
+<section class="slide" data-title="CCTV 49 จุด">
+  <div class="head"><div class="k rv">CCTV SYSTEM</div><h2 class="rv">กล้องวงจรปิด <span class="grad">49 ตัว</span> ครอบคลุมทั้ง 4 ชั้น</h2></div>
+  <div class="body" style="display:grid;grid-template-columns:.95fr 1.05fr;gap:5rem;margin-top:4rem">
+    <div>
+      <table class="tbl rv">
+        <tr><th>ชั้น</th><th>360° Fisheye</th><th>180° Panoramic</th><th>รวม</th></tr>
+        <tr><td>ชั้น 1</td><td>8</td><td>10</td><td><b>18</b></td></tr>
+        <tr><td>ชั้น 2</td><td>9</td><td>2</td><td><b>11</b></td></tr>
+        <tr><td>ชั้น 3</td><td>9</td><td>2</td><td><b>11</b></td></tr>
+        <tr><td>ชั้น 4</td><td>7</td><td>2</td><td><b>9</b></td></tr>
+        <tr class="tot"><td>รวม</td><td>33</td><td>16</td><td>49</td></tr>
+      </table>
+      <div class="mini m2 rv" style="margin-top:2.6rem">
+        <div class="kv"><b>NVR 64 <em>ช่อง</em></b><span>HDD 8×10 TB RAID 5 (≈70 TB ใช้งาน) · ใช้ 49 / เหลือขยาย 15 ช่อง</span></div>
+        <div class="kv"><b>30 <em>วัน</em></b><span>บันทึก 24 ชม. 4MP H.265 (ออกแบบที่ 4 Mbps ≈ 63.5 TB)</span></div>
+        <div class="kv"><b>≈2,176 <em>ม.</em></b><span>สาย UTP Cat6 (รวมเผื่อ 15%)</span></div>
+        <div class="kv"><b>≈211 <em>ม.</em></b><span>Fiber OM3 6 core ต่อ IDF ทุกชั้น</span></div>
+      </div>
+    </div>
+    <div class="rv r">
+      <div class="ph contain frame" style="height:30rem"><img src="assets/img/crop-f2-plan.jpg" alt="แปลนติดตั้ง CCTV ชั้น 2"></div>
+      <ul class="ul" style="margin-top:3rem">
+        <li>จำนวนและชนิดกล้อง <b>ตรงตามแบบเดิม</b> (360° 33 ตัว + 180° 16 ตัว)</li>
+        <li>กล้อง 4MP H.265 PoE · ภายนอกอาคาร IP67/IK10</li>
+        <li>ตู้ <b>MDF หลัก ห้อง ผอ./ธุรการ ชั้น 2</b> + ตู้ IDF ทุกชั้น · UPS ทุกตู้</li>
+        <li>จอแสดงผล 43" ที่ห้อง ผอ. ดูภาพสดทุกกล้อง</li>
+      </ul>
+      <p class="src">ภาพ: แบบติดตั้ง AV-CTV-TTP-03 ชั้น 2 (Rev A, 27 พ.ย. 2569 — แบบเพื่อนำเสนอ ไม่ใช่แบบก่อสร้าง)</p>
+    </div>
+  </div>
+</section>
+
+<!-- 6 CCTV BACKBONE -->
+<section class="slide" data-title="โครงข่าย MDF/IDF">
+  <div class="head"><div class="k rv">BACKBONE &amp; RISER</div><h2 class="rv">โครงข่ายหลัก <span class="grad">MDF + IDF 4 ชั้น</span></h2></div>
+  <div class="body" style="display:grid;grid-template-columns:1.2fr .8fr;gap:5rem;margin-top:4rem">
+    <div class="ph contain frame rv l" style="height:64rem"><img src="assets/img/crop-riser.jpg" alt="Riser diagram ระบบกล้องวงจรปิด"></div>
+    <div class="rv r">
+      <div class="list" style="gap:2.2rem">
+        <div class="card feat" style="padding:3rem 3.2rem"><div class="icb sm blue"><i data-i="server"></i></div><div><h4>MDF — ห้อง ผอ./ธุรการ ชั้น 2</h4><p style="font-size:2.2rem;margin-top:.6rem">Floor Rack 27U · Core Switch L2+ (8 SFP) · NVR 64 ช่อง · UPS 3 kVA</p></div></div>
+        <div class="card feat" style="padding:3rem 3.2rem"><div class="icb sm"><i data-i="box"></i></div><div><h4>IDF ทุกชั้น (4 ตู้)</h4><p style="font-size:2.2rem;margin-top:.6rem">PoE+ Switch (ชั้น 1: 24 พอร์ต · ชั้น 2–4: 16 พอร์ต) · Patch Panel · UPS 1 kVA</p></div></div>
+        <div class="card feat" style="padding:3rem 3.2rem"><div class="icb sm or"><i data-i="cable"></i></div><div><h4>Fiber OM3 ระหว่างชั้น</h4><p style="font-size:2.2rem;margin-top:.6rem">สายหลักแยกจากสายไฟฟ้า ขยายระบบ Wi-Fi / Access Control บนโครงข่ายเดียวกันได้</p></div></div>
+      </div>
+      <p class="src">ตำแหน่ง MDF/IDF เป็น "ตำแหน่งเสนอ" — ต้องยืนยันพื้นที่และการเดินท่อกับโรงเรียนในการสำรวจหน้างาน</p>
+    </div>
+  </div>
+</section>
+
+<!-- 7 NETWORK + ACCESS -->
+<section class="slide" data-title="Wi-Fi + Access Control">
+  <div class="head"><div class="k rv">NETWORK · WI-FI · ACCESS CONTROL</div><h2 class="rv">Wi-Fi <span class="grad">25 จุด</span> และ Access Control <span class="grad">9 จุด</span></h2></div>
+  <div class="body" style="display:grid;grid-template-columns:.9fr 1.1fr;gap:5rem;margin-top:4rem">
+    <div>
+      <table class="tbl rv">
+        <tr><th>ชั้น</th><th>Wi-Fi AP</th><th>Access Control</th></tr>
+        <tr><td>ชั้น 1</td><td>5</td><td>3</td></tr>
+        <tr><td>ชั้น 2</td><td>8</td><td>6</td></tr>
+        <tr><td>ชั้น 3</td><td>6</td><td>–</td></tr>
+        <tr><td>ชั้น 4</td><td>6</td><td>–</td></tr>
+        <tr class="tot"><td>รวม</td><td>25</td><td>9</td></tr>
+      </table>
+      <ul class="ul rv" style="margin-top:3rem">
+        <li>ใช้ <b>Fiber backbone + IDF ชุดเดียวกับ CCTV</b> ลดงานเดินสายซ้ำซ้อน</li>
+        <li>แนะนำแยก VLAN: CCTV / Wi-Fi ครู / Wi-Fi นักเรียน / Access Control</li>
+        <li>Access Control ชั้น 3–4 <b>ยังไม่มีในแบบ</b> → เสนอเพิ่มที่ห้องเก็บสาร/แล็บเคมี</li>
+      </ul>
+    </div>
+    <div class="rv r">
+      <div class="ph frame" style="height:48rem"><img src="assets/shots3d/3d-floor2-net.jpg" alt="โมเดล 3D ชั้น 2 Wi-Fi และ Access Control"></div>
+      <p class="src">ภาพจากโมเดล 3D ชั้น 2 (เปิดเฉพาะ Wi-Fi + Access Control) · สเปก AP / มาตรฐาน Wi-Fi ไม่ระบุในแบบ — กำหนดใน TOR</p>
+    </div>
+  </div>
+</section>
+
+<!-- 8 SOLAR -->
+<section class="slide" data-title="โซลาร์ 124 แผง">
+  <div class="head"><div class="k rv">SOLAR ROOFTOP</div><h2 class="rv">โซลาร์บนหลังคา <span class="grad">124 แผง</span> ตามแบบ E-26</h2></div>
+  <div class="body" style="display:grid;grid-template-columns:1.15fr .85fr;gap:5rem;margin-top:4rem">
+    <div class="rv l">
+      <div class="ph contain frame" style="height:44rem"><img src="assets/img/render-roof.jpg" alt="แปลนหลังคาและตำแหน่งแผงโซลาร์"></div>
+      <p class="src">3 ชุดตามแบบ: 44 + 32 + 48 แผง · ขนาดแผงในรูป 2.38 × 1.13 ม. · หลังคาด้าน F หันประมาณ SSW (≈211°) พื้นที่ ≈590 ตร.ม. — <b style="color:#B35A00">ทิศเหนือเป็นค่าประมาณจากผังบริเวณ ต้องยืนยันด้วยเข็มทิศหน้างาน</b></p>
+    </div>
+    <div class="rv r">
+      <div class="big"><span class="v">≈68</span><span class="u">kWp</span> <span class="est">ประมาณการ</span></div>
+      <p style="margin-top:1rem;font-size:2.3rem">ถ้าใช้แผง 550 W/แผง (ถ้า 600 W ≈ 74.4 kWp)</p>
+      <div class="mini m2" style="margin-top:3rem">
+        <div class="kv"><b>≈273 <em>kWh</em></b><span>ผลิตไฟ/วันเรียน (สมมติ 4.0 kWh/kWp/วัน)</span></div>
+        <div class="kv"><b>≈24°</b><span>ความชันหลังคา (จากรูปตัด)</span></div>
+      </div>
+      <div class="card" style="margin-top:3rem;padding:3rem 3.2rem;border-left:.6rem solid var(--orange)">
+        <h4>แบบยังไม่ระบุ</h4>
+        <p style="font-size:2.2rem;margin-top:.8rem">สเปก/วัตต์แผง · อินเวอร์เตอร์ · kWp · ตู้ DC/AC · มิเตอร์ / zero-export · single-line → อมรวิชั่น เอนเนอร์จี เสนอได้ทั้งชุด</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 9 DAYTIME LOAD -->
+<section class="slide" data-title="โหลดไฟฟ้ากลางวัน">
+  <div class="head"><div class="k rv">DAYTIME LOAD vs SOLAR</div><h2 class="rv">แอร์คือโหลดหลัก — โซลาร์ตามแบบ<span class="grad">ยังเล็กกว่าโหลดมาก</span></h2></div>
+  <div class="body" style="display:grid;grid-template-columns:1.05fr .95fr;gap:5.5rem;margin-top:4rem">
+    <div>
+      <div class="mini m3 rv">
+        <div class="kv"><b>≈150 <em>kW</em></b><span>โหลดเฉลี่ยกลางวัน</span></div>
+        <div class="kv"><b>≈207 <em>kW</em></b><span>พีคบ่าย</span></div>
+        <div class="kv"><b>≈1,279 <em>kWh</em></b><span>ต่อวันเรียน (08:00–16:30)</span></div>
+      </div>
+      <h4 class="rv" style="margin:3.6rem 0 2.2rem;font-size:2.6rem">โหลดเฉลี่ยแยกกลุ่ม (kW)</h4>
+      <div class="bars rv">
+        <div class="bar"><span>แอร์ VRF – คอยล์ร้อน 4 ชุด</span><div class="t"><i style="width:100%"></i></div><b>128.3</b></div>
+        <div class="bar"><span>แสงสว่าง</span><div class="t"><i class="b" style="width:6.7%"></i></div><b>8.6</b></div>
+        <div class="bar"><span>เต้ารับ</span><div class="t"><i class="b" style="width:5.5%"></i></div><b>7.0</b></div>
+        <div class="bar"><span>พัดลมคอยล์เย็น FCU 86 เครื่อง</span><div class="t"><i style="width:3.9%"></i></div><b>5.0</b></div>
+        <div class="bar"><span>ระบบแรงต่ำ (CCTV/Network/PA/FA)</span><div class="t"><i class="b" style="width:1.2%"></i></div><b>1.5</b></div>
+      </div>
+      <p class="src rv">แอร์ LG Multi V 86 FCU ≈219 kW ติดตั้ง (แบบ E-21) · แอร์ ≈89% ของโหลด · โหลดอื่นคำนวณจากแบบ E-01..06 + ค่าสมมติ (แอร์เฉลี่ย 60%, พีค 85%)</p>
+    </div>
+    <div class="rv r">
+      <div class="card" style="padding:3.6rem 4rem">
+        <h4>โซลาร์ตามแบบ เทียบโหลดกลางวัน</h4>
+        <div class="bars" style="margin-top:2.6rem">
+          <div class="bar" style="grid-template-columns:22rem 1fr 13rem"><span>ตามแบบ 124 แผง</span><div class="t"><i style="width:36%"></i></div><b>≈68 kWp</b></div>
+          <div class="bar" style="grid-template-columns:22rem 1fr 13rem"><span>ครอบคลุมโหลดเฉลี่ย</span><div class="t"><i class="b" style="width:100%"></i></div><b>≈188 kWp</b></div>
+        </div>
+        <div class="mini m2" style="margin-top:3rem">
+          <div class="kv"><b>≈19<em>%</em></b><span>โซลาร์ตามแบบครอบคลุมพลังงานกลางวัน</span></div>
+          <div class="kv"><b>≈221k <em>บาท/ปี</em></b><span>ประหยัดได้ ด้วยระบบ ≈68 kWp <span class="est" style="margin-top:.8rem">ประมาณการ</span></span></div>
+        </div>
+        <p class="src">สมมติฐาน: 550 W/แผง · 4.0 kWh/kWp/วัน · 4.5 บาท/kWh · 200 วันเรียน/ปี · ใช้เองเกือบ 100% (ยังไม่นับเสาร์-อาทิตย์/ปิดเทอม) — ต้องยืนยันด้วยบิลค่าไฟ 12 เดือน</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 PROPOSED ADDITIONS -->
+<section class="slide" data-title="สิ่งที่เราเสนอเพิ่ม">
+  <div class="head"><div class="k rv">OUR PROPOSALS</div><h2 class="rv">จุดที่ <span class="grad">ยังไม่มีในแบบ</span> — อมรวิชั่นเสนอเพิ่ม</h2></div>
+  <div class="body prop" style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;margin-top:4rem">
+    <div>
+      <div class="list" style="gap:1.6rem">
+        <div class="card feat rv l" style="padding:2.8rem 3.2rem"><div class="icb sm blue"><i data-i="server"></i></div><div><h4>ห้องแร็ค + UPS <span class="tag" style="font-size:1.8rem;padding:.4rem 1.2rem">1 จุด</span></h4><p style="font-size:2.2rem;margin-top:.4rem">แบบเดิมไม่มี MDF/IDF/UPS — เสนอห้อง ผอ./ธุรการ ชั้น 2 (หรือห้องเก็บของใต้บันได ชั้น 1) ยืนยันหน้างาน</p></div></div>
+        <div class="card feat rv l" style="padding:2.8rem 3.2rem"><div class="icb sm"><i data-i="alert"></i></div><div><h4>ปุ่มฉุกเฉิน + PA Lockdown <span class="tag" style="font-size:1.8rem;padding:.4rem 1.2rem">8 จุด</span></h4><p style="font-size:2.2rem;margin-top:.4rem">โรงอาหาร · ครัว · โถงบันได · ห้อง ผอ. (จุดสั่งการ) · ห้องสมุด · แล็บเคมี</p></div></div>
+        <div class="card feat rv l" style="padding:2.8rem 3.2rem"><div class="icb sm or"><i data-i="shield"></i></div><div><h4>กล้อง + Access Control ห้องเก็บสาร <span class="tag" style="font-size:1.8rem;padding:.4rem 1.2rem">3 จุด</span></h4><p style="font-size:2.2rem;margin-top:.4rem">ห้องเก็บสารเคมี ชั้น 4 ทั้ง 3 ห้อง ยังไม่มีกล้องและไม่มีระบบควบคุมการเข้า-ออก</p></div></div>
+        <div class="card feat rv l" style="padding:2.8rem 3.2rem"><div class="icb sm blue"><i data-i="car"></i></div><div><h4>ทางเลือกเพิ่มเติม (สำรวจก่อน)</h4><p style="font-size:2.2rem;margin-top:.4rem">กล้องรอบนอก + อ่านป้ายทะเบียนที่ประตู + ลงทะเบียนผู้มาติดต่อ · โซลาร์ครบชุดพร้อมระบบ monitoring</p></div></div>
+      </div>
+    </div>
+    <div class="rv r">
+      <div class="ph frame" style="height:52rem"><img src="assets/shots3d/3d-plan-f4-prop.jpg" alt="ผัง 2D ชั้น 4 จุดเสนอเพิ่ม"></div>
+      <p class="src">ผัง 2D ชั้น 4 ในโมเดล — จุดสีเขียวมิ้นต์ = จุดเสนอเพิ่ม (รวม 12 จุดในโมเดล: แร็ค 1 · ปุ่มฉุกเฉิน 8 · กล้อง/AC ห้องเก็บสาร 3) · หมายเหตุ: โมเดลวางแร็คที่ชั้น 1 ส่วนแบบติดตั้ง Rev A วาง MDF ชั้น 2</p>
+    </div>
+  </div>
+</section>
+
+<!-- 11 PLATFORM -->
+<section class="slide dark" data-title="แพลตฟอร์มรวมศูนย์">
+  <div class="bg-anim"><span class="blob b2 px" style="--d:14;opacity:.25"></span><span class="blob b1 px" style="--d:-10;opacity:.3"></span><div class="gridlines" style="opacity:.45"></div></div>
+  <div class="head"><div class="k rv">INTEGRATED PLATFORM</div><h2 class="rv">ดูแลทุกระบบจาก<span class="grad">จุดเดียว</span> — เปิดกว้าง ไม่ผูกยี่ห้อ</h2></div>
+  <div class="body" style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;margin-top:3rem">
+    <div class="hub rv z">
+      <svg class="lk" viewBox="0 0 800 660" preserveAspectRatio="none" aria-hidden="true"><line x1="400" y1="330" x2="135" y2="70"/><line x1="400" y1="330" x2="665" y2="70"/><line x1="400" y1="330" x2="70" y2="330"/><line x1="400" y1="330" x2="730" y2="330"/><line x1="400" y1="330" x2="135" y2="590"/><line x1="400" y1="330" x2="665" y2="590"/></svg>
+      <div class="core"><b>ศูนย์ควบคุม<br>ห้อง ผอ.</b><span>VMS / Dashboard</span></div>
+      <div class="node" style="left:0;top:0"><i data-i="cctv"></i><b>CCTV 49</b><span>ONVIF · NVR 64 ช่อง</span></div>
+      <div class="node" style="right:0;top:0"><i data-i="scan"></i><b>Access Control</b><span>9 + จุดเสนอ</span></div>
+      <div class="node" style="left:-4rem;top:25rem;width:26rem"><i data-i="alert"></i><b>PA Lockdown</b><span>ปุ่มฉุกเฉิน</span></div>
+      <div class="node" style="right:-4rem;top:25rem;width:26rem"><i data-i="globe"></i><b>Wi-Fi 25</b><span>VLAN แยกกลุ่ม</span></div>
+      <div class="node" style="left:0;bottom:0"><i data-i="bolt"></i><b>แจ้งเหตุเพลิงไหม้</b><span>รับสัญญาณแจ้งเตือน</span></div>
+      <div class="node" style="right:0;bottom:0"><i data-i="sun"></i><b>Solar Monitoring</b><span>ผลิต/ใช้ไฟแบบเรียลไทม์</span></div>
+    </div>
+    <div class="rv r">
+      <h4 style="font-size:2.8rem;margin-bottom:2.2rem">ตัวอย่างข้อความ TOR แบบเปิด (brand-neutral)</h4>
+      <div class="tor">
+        <div>กล้องและเครื่องบันทึกต้องรองรับมาตรฐาน <b>ONVIF</b> และเชื่อมต่อผ่าน <b>SDK/API แบบเปิด</b></div>
+        <div>ซอฟต์แวร์บริหารจัดการต้องรองรับอุปกรณ์ได้ <b>ไม่น้อยกว่า 3 ยี่ห้อ</b> ไม่ระบุยี่ห้อหรือรุ่น</div>
+        <div>กำหนดสเปกเชิงประสิทธิภาพ: ความละเอียด ≥ 4MP · H.265 · บันทึก ≥ 30 วัน · RAID 5</div>
+        <div>เผื่อขยายระบบ (NVR 64 ช่อง ใช้งาน 49) และเชื่อมต่อศูนย์ CCTV เทศบาลได้ (ONVIF/RTSP)</div>
+      </div>
+      <p class="src">ข้อความตัวอย่างเพื่อหารือ — ปรับตามระเบียบจัดซื้อจัดจ้างของเทศบาล</p>
+    </div>
+  </div>
+</section>
+
+<!-- 12 NEXT STEPS -->
+<section class="slide dark" data-title="ขั้นตอนถัดไป">
+  <div class="bg-anim"><span class="blob b1 px" style="--d:-10;opacity:.3"></span><div class="gridlines" style="opacity:.6"></div></div>
+  <div class="head"><div class="k rv">NEXT STEPS</div><h2 class="rv">ขั้นตอนถัดไป <span class="grad">จากสำรวจถึงส่งมอบ</span></h2></div>
+  <div class="tl t6">
+    <div class="tl-line"><i></i></div>
+    <div class="tl-item rv"><div class="year">29 พ.ย.</div><div class="dot"></div><h4>สำรวจหน้างาน</h4><p>ยืนยันทิศเหนือ หลังคา ห้อง MDF ตู้ MDB/มิเตอร์ ขอบิลค่าไฟ 12 เดือน</p></div>
+    <div class="tl-item rv"><div class="year">STEP 2</div><div class="dot"></div><h4>ปรับแบบ + BOQ</h4><p>ปรับตำแหน่งอุปกรณ์ ปริมาณสาย และขนาดโซลาร์ตามข้อมูลจริง</p></div>
+    <div class="tl-item rv"><div class="year">STEP 3</div><div class="dot"></div><h4>ร่าง TOR แบบเปิด</h4><p>สเปกเชิงประสิทธิภาพ ONVIF + SDK/API รองรับ ≥ 3 ยี่ห้อ</p></div>
+    <div class="tl-item rv"><div class="year">STEP 4</div><div class="dot"></div><h4>งบประมาณ</h4><p>แยกหมวด CCTV/เครือข่าย/ความปลอดภัย และโซลาร์</p></div>
+    <div class="tl-item rv"><div class="year">STEP 5</div><div class="dot"></div><h4>ติดตั้ง + ตรวจรับ</h4><p>ทดสอบทุกจุด ส่งแบบ As-built อบรมผู้ใช้งาน</p></div>
+    <div class="tl-item rv"><div class="year">STEP 6</div><div class="dot"></div><h4>ดูแลหลังการขาย</h4><p>บำรุงรักษาและซัพพอร์ตต่อเนื่อง</p></div>
+  </div>
+  <div class="ask">
+    <div class="card feat rv"><div class="icb sm or"><i data-i="clipboard"></i></div><div><h4>ขอจากโรงเรียน/เทศบาล</h4><p style="font-size:2.2rem;margin-top:.6rem">บิลค่าไฟย้อนหลัง 12 เดือน · แบบไฟฟ้า/MDB · ขนาดหม้อแปลง</p></div></div>
+    <div class="card feat rv"><div class="icb sm blue"><i data-i="pin"></i></div><div><h4>ยืนยันร่วมกันหน้างาน</h4><p style="font-size:2.2rem;margin-top:.6rem">ห้อง MDF/IDF · ทิศเหนือ/หลังคา · ขอบเขตกล้องรอบนอก</p></div></div>
+    <div class="card feat rv"><div class="icb sm"><i data-i="check"></i></div><div><h4>สิ่งที่อมรวิชั่นส่งมอบ</h4><p style="font-size:2.2rem;margin-top:.6rem">แบบ + BOQ ฉบับปรับปรุง · ร่าง TOR แบบเปิด · ข้อเสนอโซลาร์</p></div></div>
+  </div>
+  <p class="src rv" style="position:absolute;left:12rem;bottom:9.5rem;margin:0">กำหนดเวลาขั้นที่ 2–6 จะสรุปร่วมกับโรงเรียนและเทศบาลหลังการสำรวจหน้างาน</p>
+</section>
+
+<!-- 13 CONTACT -->
+<section class="slide dark cover cl3" data-title="ติดต่อเรา">
+  <div class="cv-bg" aria-hidden="true">
+    <img class="cv-photo" src="assets/img/render-ext-a.jpg" width="2000" height="1250" alt="">
+    <span class="cv-shade cl-shade"></span>
+    <span class="blob b1 px" style="--d:-18;opacity:.4"></span><span class="blob b2 px" style="--d:20;opacity:.3"></span>
+    <div class="gridlines" style="opacity:.5"></div>
+    <span class="cl-wave w1"></span><span class="cl-wave w2"></span><span class="cl-wave w3"></span>
+  </div>
+  <div class="cover-in cl-in">
+    <div class="cl-copy">
+      <img class="logo av-logo rv" src="assets/img/logo-white.webp" width="900" height="382" alt="Amorn Vision">
+      <div class="cl-thanks rv"><span class="grad">ขอบคุณครับ</span><em>Thank you</em></div>
+      <div class="cl-head rv"><div class="k">GET IN TOUCH</div><h2>ติดต่อเรา</h2></div>
+      <div class="cl-co rv"><div class="co">บริษัท อมรวิชั่น จำกัด<small>AMORN VISION CO., LTD.</small></div>
+        <p class="cl-addr"><i data-i="pin"></i><span>108/603-604 ถ.พหลโยธิน แขวงอนุสาวรีย์ เขตบางเขน กรุงเทพมหานคร 10220</span></p></div>
+      <div class="cl-cards">
+        <a class="cl-card rv" href="tel:+66814100222"><span class="icb"><i data-i="phone"></i></span><span class="cl-t"><small>โทร</small><b>081-410-0222</b></span><span class="cl-go">›</span></a>
+        <a class="cl-card rv" href="https://line.me/R/ti/p/@amornvisionenergy" target="_blank" rel="noopener"><span class="icb cl-line"><i data-i="line"></i></span><span class="cl-t"><small>LINE Official</small><b>@amornvisionenergy</b></span><span class="cl-go">›</span></a>
+        <a class="cl-card rv" href="https://amornvision.co.th/" target="_blank" rel="noopener"><span class="icb blue"><i data-i="globe"></i></span><span class="cl-t"><small>Website</small><b>www.amornvision.co.th</b></span><span class="cl-go">›</span></a>
+        <a class="cl-card rv" href="mailto:sukasame@amornvision.co.th"><span class="icb blue"><i data-i="mail"></i></span><span class="cl-t"><small>Email</small><b>sukasame@amornvision.co.th</b></span><span class="cl-go">›</span></a>
+      </div>
+    </div>
+    <div class="cl-side">
+      <a class="cl-qr rv z" href="https://line.me/R/ti/p/@amornvisionenergy" target="_blank" rel="noopener">
+        <span class="cl-qr-k">LINE OFFICIAL</span>
+        <span class="cl-qr-tile"><img src="assets/img/qr-line.png" width="840" height="840" alt="QR Code LINE @amornvisionenergy"><i class="q1"></i><i class="q2"></i><i class="q3"></i><i class="q4"></i></span>
+        <b>สแกนเพื่อเพิ่มเพื่อนทาง LINE</b>
+        <span class="line-badge"><i data-i="line"></i>@amornvisionenergy</span>
+      </a>
+      <div class="quote cl-quote rv">“ ซื่อสัตย์เรื่องสินค้า จริงใจเรื่องบริการ ”</div>
+    </div>
+  </div>
+  <div class="foot" style="left:12rem;bottom:4rem;letter-spacing:.1em;text-transform:none">© Amorn Vision Co., Ltd. · ข้อมูลในเอกสารนี้จัดทำเพื่อการนำเสนอ ตัวเลขที่ระบุ "ประมาณการ" ต้องยืนยันหลังสำรวจหน้างาน</div>
+</section>
+
+</main>
+
+<div id="ui">
+  <button id="bPrev" aria-label="ก่อนหน้า" title="ก่อนหน้า (←)">‹</button>
+  <div id="counter">01 / 13</div>
+  <button id="bNext" aria-label="ถัดไป" title="ถัดไป (→)">›</button>
+  <button id="bOv" class="dk" aria-label="ภาพรวมสไลด์" title="ภาพรวม (O)">▦</button>
+  <button id="bFs" class="dk" aria-label="เต็มจอ" title="เต็มจอ (F)">⛶</button>
+</div>
+<div id="hint"><kbd>←</kbd><kbd>→</kbd> เปลี่ยนสไลด์ · <kbd>F</kbd> เต็มจอ · <kbd>O</kbd> ภาพรวม · ปัดหน้าจอบนแท็บเล็ต</div>
+<div id="overview" role="dialog" aria-label="ภาพรวมสไลด์"><h5>Amorn Vision <span>·</span> ภาพรวมสไลด์ทั้งหมด</h5><div class="ov-grid"></div></div>
+<script>
+/* Live 3D: load the iframe only when its slide opens; fall back to the static screenshot when offline or on ?static=1 / print */
+(function(){
+  var box=document.getElementById('v3d'); if(!box) return;
+  var fr=box.querySelector('iframe'), st=document.getElementById('v3dState'), sw=document.getElementById('v3dSw');
+  var forceStatic=/[?&]static=1/.test(location.search), loaded=false;
+  function setOff(off){box.classList.toggle('off',off);st.textContent=off?'■ ภาพนิ่ง':'● LIVE';sw.textContent=off?'เปิดโมเดล LIVE':'สลับเป็นภาพนิ่ง'}
+  function load(){ if(loaded||forceStatic) return; if(!navigator.onLine){setOff(true);return}
+    loaded=true; fr.src=fr.getAttribute('data-src'); setOff(false);
+    var t=setTimeout(function(){if(!fr.__ok)setOff(true)},15000); fr.addEventListener('load',function(){fr.__ok=true;clearTimeout(t)}); }
+  if(forceStatic) setOff(true);
+  window.__live3d=function(s){ if(s.contains(box)) load(); };
+  sw.addEventListener('click',function(e){e.stopPropagation(); if(box.classList.contains('off')){forceStatic=false;if(!loaded)load();else setOff(false)} else setOff(true)});
+  window.addEventListener('offline',function(){setOff(true)});
+  /* give arrow keys back to the deck when the pointer leaves the 3D model */
+  box.addEventListener('mouseleave',function(){ if(document.activeElement===fr){fr.blur();window.focus()} });
+  box.addEventListener('click',function(e){e.stopPropagation()});
+})();
+</script>
+<script src="assets/deck.js"></script>
+</body>
+</html>
